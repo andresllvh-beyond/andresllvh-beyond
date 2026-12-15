@@ -2,7 +2,6 @@
 
 - 💼 Desenvolvedor na **Beyond the Bytes**
 - 🎓 Análise e Desenvolvimento de Sistemas – Unipê
-- 🤖 Interesse em automação e IA aplicada
 - 🌐 Portfólio: [portfolioandresllvh.vercel.app](https://portfolioandresllvh.vercel.app/)
 - 🗂️ Projetos pessoais: [@andresllvh](https://github.com/andresllvh)
 
